@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Emily Smith — Diseñadora gráfica</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Emily Smith</a>
+        <button
+          class="menu-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          ☰
+        </button>
+        <nav id="main-nav" class="nav">
+          <ul>
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">Sobre mí</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero con foto -->
+      <section class="hero container">
+        <div class="hero-text">
+          <h1>Hola — soy Emily Smith</h1>
+          <p>Diseñadora gráfica freelance. Branding · Editorial · Digital</p>
+          <a class="cta" href="portfolio.html">Ver mi portfolio</a>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://picsum.photos/500/350?random=1"
+            alt="Visual de proyecto destacado"
+            class="hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Proyectos destacados -->
+      <section class="featured container">
+        <h2>Proyectos destacados</h2>
+        <div class="grid">
+          <article class="card">
+            <a class="card-media" href="portfolio.html#item1">
+              <img
+                src="https://picsum.photos/400/250?random=2"
+                alt="Proyecto 1"
+              />
+            </a>
+            <h3>Branding para café</h3>
+            <p>Identidad visual completa para cafetería local.</p>
+            <a class="link" href="portfolio.html#item1">Ver detalles →</a>
+          </article>
+
+          <article class="card">
+            <a class="card-media" href="portfolio.html#item2">
+              <img
+                src="https://picsum.photos/400/250?random=3"
+                alt="Proyecto 2"
+              />
+            </a>
+            <h3>Portada editorial</h3>
+            <p>Diseño de portada y maquetación para revista.</p>
+            <a class="link" href="portfolio.html#item2">Ver detalles →</a>
+          </article>
+
+          <article class="card">
+            <a class="card-media" href="portfolio.html#item3">
+              <img
+                src="https://picsum.photos/400/250?random=4"
+                alt="Proyecto 3"
+              />
+            </a>
+            <h3>Material digital</h3>
+            <p>Campaña para redes sociales y banners web.</p>
+            <a class="link" href="portfolio.html#item3">Ver detalles →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> Emily Smith — Diseñadora gráfica ·
+          <a href="contact.html">Contacto</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

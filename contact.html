@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contacto — Emily Smith</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Emily Smith</a>
+        <button
+          class="menu-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          id="menuToggle4"
+        >
+          ☰
+        </button>
+        <nav id="main-nav" class="nav">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">Sobre mí</a></li>
+            <li><a href="contact.html" class="active">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container contact-page">
+      <h1>Contacto</h1>
+      <p>Completá el formulario y te respondo en menos de 48 horas.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Nombre</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="subject">Asunto</label>
+        <input id="subject" name="subject" type="text" required />
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit" class="btn-submit">Enviar</button>
+
+        <div
+          id="formMessage"
+          class="form-message"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year4"></span> Emily Smith — Diseñadora gráfica</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

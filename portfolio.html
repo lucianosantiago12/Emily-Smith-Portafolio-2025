@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Emily Smith</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Emily Smith</a>
+        <button
+          class="menu-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          id="menuToggle2"
+        >
+          ☰
+        </button>
+        <nav id="main-nav" class="nav">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="about.html">Sobre mí</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Portfolio</h1>
+      <p>
+        Galería de trabajos seleccionados. Hacé click en "Ver más" para leer
+        detalles.
+      </p>
+
+      <section class="grid portfolio-grid">
+        <article id="item1" class="portfolio-item">
+          <div class="media">
+            <img
+              src="https://picsum.photos/seed/cafe/600/400"
+              alt="Proyecto 1"
+            />
+          </div>
+          <div class="meta">
+            <h3>Branding — Café La Esquina</h3>
+            <p>
+              Logotipo, paleta y papelería para cafetería local. Propuesta
+              centrada en una estética cálida y cercana.
+            </p>
+            <button
+              class="btn-details"
+              data-title="Branding — Café La Esquina"
+              data-desc="Logotipo, paleta, papelería y mockups."
+            >
+              Ver más
+            </button>
+          </div>
+        </article>
+
+        <article id="item2" class="portfolio-item">
+          <div class="media">
+            <img
+              src="https://picsum.photos/seed/revista/600/400"
+              alt="Proyecto 2"
+            />
+          </div>
+          <div class="meta">
+            <h3>Editorial — Revista Nova</h3>
+            <p>
+              Diseño de portada y composición editorial para número especial de
+              la revista Nova.
+            </p>
+            <button
+              class="btn-details"
+              data-title="Editorial — Revista Nova"
+              data-desc="Portada, maquetación y retícula editorial."
+            >
+              Ver más
+            </button>
+          </div>
+        </article>
+
+        <article id="item3" class="portfolio-item">
+          <div class="media">
+            <img
+              src="https://picsum.photos/seed/campana/600/400"
+              alt="Proyecto 3"
+            />
+          </div>
+          <div class="meta">
+            <h3>Digital — Campaña social</h3>
+            <p>
+              Set de piezas para redes (posts, stories), banners y adaptaciones
+              para formatos móviles.
+            </p>
+            <button
+              class="btn-details"
+              data-title="Digital — Campaña social"
+              data-desc="Diseño adaptativo para redes y banners web."
+            >
+              Ver más
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Modal -->
+      <div
+        id="modal"
+        class="modal"
+        role="dialog"
+        aria-hidden="true"
+        aria-labelledby="modalTitle"
+      >
+        <div class="modal-content">
+          <button id="modalClose" class="modal-close" aria-label="Cerrar">
+            ✕
+          </button>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year2"></span> Emily Smith — Diseñadora gráfica</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
